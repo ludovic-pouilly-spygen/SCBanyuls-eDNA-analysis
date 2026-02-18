@@ -1,5 +1,5 @@
-Indicateur,Avant_med,Pendant_med,Apres_med,H_KW,p_KW,Sig,U_MW,p_MW
-R,25.0,50.0,35.0,5.5,0.064,ns,279,0.5223
-Elasmo,0.0,1.0,0.0,4.9,0.0862,ns,248,1.0
-TopPred,1.0,6.0,5.0,7.53,0.0231,*,238,0.852
-Commercial,11.5,22.0,17.0,5.82,0.0545,ns,266,0.7022
+"Indicateur","Avant_med","Pendant_med","Apres_med","H","p_KW","Sig","p_MW"
+"R",25,50,35,5.5,0.064,"ns",0.5223
+"Elasmo",0,1,0,4.9,0.0862,"ns",1
+"TopPred",1,6,5,7.53,0.0231,"*",0.852
+"Commercial",11.5,22,17,5.82,0.0545,"ns",0.7022

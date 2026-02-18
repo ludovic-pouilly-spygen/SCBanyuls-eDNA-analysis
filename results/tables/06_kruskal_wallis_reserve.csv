@@ -1,6 +1,6 @@
-Indicateur,Reserve_med,NonReserve_med,H,p,Sig
-R,32.0,30.0,1.06,0.3026,ns
-Elasmo,0.0,0.0,0.14,0.704,ns
-TopPred,4.0,4.0,0.46,0.4972,ns
-DeBRa,0.230769230769231,0.3279569892473115,8.17,0.0043,**
-Commercial,16.0,16.5,0.02,0.8996,ns
+"Indicateur","Reserve_med","NonReserve_med","H","p","Sig"
+"R",32,30,1.06,0.3026,"ns"
+"Elasmo",0,0,0.14,0.704,"ns"
+"TopPred",4,4,0.46,0.4972,"ns"
+"DeBRa",0.230769230769231,0.327956989247311,8.17,0.0043,"**"
+"Commercial",16,16.5,0.02,0.8996,"ns"
