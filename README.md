@@ -84,7 +84,7 @@ jupyter notebook notebooks/SCBanyuls_analyses.ipynb
 
 ```
 SPYGEN (2025). Analyse reproductible de l'ichtyodiversité par ADNe — Golfe du Lion,
-Réserve Naturelle Marine de Cerbère-Banyuls (2018–2025). https://github.com/SPYGEN/SCBanyuls-eDNA-analysis
+Réserve Naturelle Marine de Cerbère-Banyuls (2018–2025). http://github.com/ludovic-pouilly-spygen/SCBanyuls-eDNA-analysis
 ```
 
 ### Licence
