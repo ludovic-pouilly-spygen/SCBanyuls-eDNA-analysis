@@ -60,14 +60,62 @@ SCBanyuls-eDNA-analysis/
 | 20 | 10 | Kruskal-Wallis COVID | 3 périodes, sites réserve |
 | 21 | 10 | Mann-Whitney post-hoc | Pendant vs après COVID |
 
-### Installation
+### Installation et exécution
+
+#### Option 1 — avec `uv` (recommandé, aucune configuration)
+
+[`uv`](https://docs.astral.sh/uv/) gère automatiquement Python, les dépendances et l'environnement virtuel.
 
 ```bash
-git clone https://github.com/SPYGEN/SCBanyuls-eDNA-analysis.git
+# Installer uv (une seule fois)
+# macOS / Linux
+curl -LsSf https://astral.sh/uv/install.sh | sh
+source $HOME/.local/bin/env
+
+# Windows (PowerShell)
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+
+# Cloner et lancer
+git clone https://github.com/ludovic-pouilly-spygen/SCBanyuls-eDNA-analysis.git
 cd SCBanyuls-eDNA-analysis
+uv run --with jupyter --with pandas --with numpy --with scipy --with matplotlib \
+    jupyter notebook notebooks/SCBanyuls_analyses.ipynb
+```
+
+Dans Jupyter, cliquer sur **Kernel → Restart & Run All** pour exécuter les 32 cellules.
+
+#### Option 2 — avec pip (environnement classique)
+
+```bash
+git clone https://github.com/ludovic-pouilly-spygen/SCBanyuls-eDNA-analysis.git
+cd SCBanyuls-eDNA-analysis
+
+# Créer un environnement virtuel (recommandé)
+python3 -m venv .venv
+source .venv/bin/activate        # macOS/Linux
+# .venv\Scripts\activate         # Windows
+
 pip install -r requirements.txt
 jupyter notebook notebooks/SCBanyuls_analyses.ipynb
 ```
+
+#### Option 3 — avec conda/mamba
+
+```bash
+git clone https://github.com/ludovic-pouilly-spygen/SCBanyuls-eDNA-analysis.git
+cd SCBanyuls-eDNA-analysis
+conda create -n scbanyuls python=3.11 pandas numpy scipy matplotlib jupyter -y
+conda activate scbanyuls
+jupyter notebook notebooks/SCBanyuls_analyses.ipynb
+```
+
+> **Note** : le notebook détecte automatiquement son répertoire de travail. Aucune configuration supplémentaire n'est nécessaire.
+
+#### Résultats générés
+
+Après exécution, les résultats sont dans `results/` :
+- `results/figures/` — 7 figures PNG (150 dpi)
+- `results/tables/` — 7 tables CSV
 
 ### Reproductibilité
 
@@ -84,7 +132,7 @@ jupyter notebook notebooks/SCBanyuls_analyses.ipynb
 
 ```
 SPYGEN (2025). Analyse reproductible de l'ichtyodiversité par ADNe — Golfe du Lion,
-Réserve Naturelle Marine de Cerbère-Banyuls (2018–2025). http://github.com/ludovic-pouilly-spygen/SCBanyuls-eDNA-analysis
+Réserve Naturelle Marine de Cerbère-Banyuls (2018–2025). https://github.com/ludovic-pouilly-spygen/SCBanyuls-eDNA-analysis
 ```
 
 ### Licence
